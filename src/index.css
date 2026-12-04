@@ -1,0 +1,28 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-coral: #F07865;
+  --color-peach: #FFB49E;
+  --color-darkbrown: #34252A;
+  --color-cream: #FFF4ED;
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
